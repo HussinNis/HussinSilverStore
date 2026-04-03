@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حسين للفضيات</string>
+    <string name="app_name_en">Hussein Silver Store</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">حسين للفضيات</string>
+    <string name="welcome_subtitle">متجرك الأول للفضة الخالصة</string>
+    <string name="welcome_tagline">سبائك · أونصات · أكسسوارات</string>
+    <string name="btn_login">تسجيل الدخول</string>
+    <string name="btn_continue_guest">تصفح كضيف</string>
+
+    <!-- Auth Dialog -->
+    <string name="dialog_auth_title">مرحباً بك</string>
+    <string name="dialog_auth_message">هل لديك حساب بالفعل أم تريد إنشاء حساب؟</string>
+    <string name="dialog_have_account">لدي حساب</string>
+    <string name="dialog_create_account">إنشاء حساب</string>
+
+    <!-- Login -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="login_subtitle">أهلاً بعودتك</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_sign_in">دخول</string>
+    <string name="no_account">ليس لديك حساب؟ سجل الآن</string>
+
+    <!-- Register -->
+    <string name="register_title">إنشاء حساب</string>
+    <string name="register_subtitle">انضم إلى عائلة حسين للفضيات</string>
+    <string name="hint_name">الاسم الكامل</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="btn_create_account">إنشاء الحساب</string>
+    <string name="have_account">لديك حساب؟ سجل دخولك</string>
+
+    <!-- Main -->
+    <string name="silver_price_label">سعر أونصة الفضة العالمي</string>
+    <string name="price_unit">دولار / أونصة</string>
+    <string name="last_updated">آخر تحديث: %1$s</string>
+    <string name="price_updating">جاري التحديث…</string>
+    <string name="price_error">تعذر التحديث - آخر سعر محفوظ</string>
+
+    <!-- Categories -->
+    <string name="category_bullion">سبائك</string>
+    <string name="category_accessories">اكسسوارات</string>
+    <string name="category_calculator">الحاسبة</string>
+
+    <!-- Cart -->
+    <string name="cart_title">سلة المشتريات</string>
+    <string name="cart_empty">سلتك فارغة</string>
+    <string name="cart_empty_sub">ابدأ بإضافة منتجات رائعة</string>
+    <string name="btn_add_cart">أضف للسلة</string>
+    <string name="btn_clear_cart">إفراغ السلة</string>
+    <string name="btn_checkout">إتمام الطلب</string>
+
+    <!-- Cart Totals -->
+    <string name="subtotal_label">المجموع قبل الهامش</string>
+    <string name="margin_label">هامش الربح (10%)</string>
+    <string name="total_label">الإجمالي النهائي</string>
+    <string name="currency_usd">USD</string>
+
+    <!-- Calculator -->
+    <string name="calc_title">حاسبة سعر الفضة</string>
+    <string name="calc_subtitle">احسب سعر الفضة بالجرام</string>
+    <string name="hint_grams">عدد الجرامات</string>
+    <string name="btn_calculate">احسب</string>
+    <string name="btn_add_to_cart_calc">إضافة كطلب للسلة</string>
+    <string name="price_per_gram">سعر الجرام</string>
+    <string name="price_before_margin">السعر قبل الهامش</string>
+    <string name="margin_amount">قيمة الهامش (10%)</string>
+    <string name="total_price">الإجمالي النهائي</string>
+
+    <!-- Products -->
+    <string name="weight_grams">%1$s جرام</string>
+    <string name="weight_kg">%1$s كيلو</string>
+    <string name="product_added">تمت الإضافة للسلة ✓</string>
+    <string name="product_updated">تم تحديث الكمية في السلة</string>
+
+    <!-- Errors -->
+    <string name="err_empty_email">الرجاء إدخال البريد الإلكتروني</string>
+    <string name="err_invalid_email">بريد إلكتروني غير صحيح</string>
+    <string name="err_empty_password">الرجاء إدخال كلمة المرور</string>
+    <string name="err_short_password">كلمة المرور يجب أن تكون 6 أحرف على الأقل</string>
+    <string name="err_password_mismatch">كلمتا المرور غير متطابقتتين</string>
+    <string name="err_login_failed">فشل تسجيل الدخول، تحقق من بياناتك</string>
+    <string name="err_register_failed">فشل إنشاء الحساب</string>
+    <string name="err_grams_empty">الرجاء إدخال عدد الجرامات</string>
+    <string name="err_grams_invalid">قيمة الجرامات غير صحيحة</string>
+    <string name="err_no_price">لا يوجد سعر متاح، يرجى الانتظار</string>
+    <string name="err_network">تعذر الاتصال بالإنترنت</string>
+
+    <!-- Logout -->
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="logout_confirm">هل تريد تسجيل الخروج؟</string>
+    <string name="btn_confirm">تأكيد</string>
+    <string name="btn_cancel">إلغاء</string>
+</resources>
